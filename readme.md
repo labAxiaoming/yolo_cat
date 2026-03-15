@@ -32,3 +32,6 @@ mkdir labels # xml2labels.py 输出的文件夹
 
 # 效果
 ![](cat_result.png )
+
+# 保存检测结果图片到视频
+- 运行 ```python images_to_video.py```
