@@ -13,7 +13,7 @@ mkdir labels # xml2labels.py 输出的文件夹
 - 准备带有目标的图片放在 images 文件夹
 - 下载 labelimg 对 images 所有图片画框得到 xml 文件夹对应 images 中的图片和框信息
 - 运行 ```python xml2labels.py``` 根据 xml 文件生成 labels 文件
-- 拆分 train/val  images 和  labels 文件夹都需要拆分，格式如下所示
+- 运行 ```python split_data.py``` 拆分 train/val  images 和  labels 文件夹都需要拆分，格式如下所示
 ```
     images/
         train/   # 训练图片
